@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Computing - Clierishza</title>
+    <link rel="icon" href="../../PICTURES/Catpics/pfp2.jpg" type="image/x-icon">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../CSS/shared.css">
+    <link rel="stylesheet" href="../../CSS/COURSES CSS/Intro.css">
+
+    <!-- Scripts -->
+    <script src="../../JS/Navbar.js" defer></script>
+    <script src="../../JS/Courses.js" defer></script>
+</head>
+
+<body>
+    <main class="main-content">
+        <!-- Header Section -->
+        <header class="course-header">
+            <button class="back-btn" onclick="history.back()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M19 12H5M12 19L5 12L12 5"
+                          stroke="white"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round" />
+                </svg>
+            </button>
+            <h1 class="course-header-title">Introduction to Computing</h1>
+        </header>
+
+        <div class="container">
+            <!-- About Section -->
+            <section class="about-section">
+                <div class="about-text">
+                    <h2>ABOUT THE SUBJECT</h2>
+                    <p>Introduction to Computing provides students with fundamental knowledge of computer systems, programming concepts, and digital literacy. This course covers basic programming principles, computer hardware, software applications, and problem-solving techniques using computational thinking.</p>
+                    <p>Students will learn essential skills in algorithm development, data representation, and basic programming languages while exploring the role of computing in modern society.</p>
+                </div>
+            </section>
+
+            <!-- Media Section -->
+            <section class="media-section">
+                <div class="media-tabs">
+                    <button class="tab-btn active" onclick="showTab('photos')">PHOTOS</button>
+                    <button class="tab-btn" onclick="showTab('videos')">VIDEOS</button>
+                </div>
+            
+                <div class="media-content">
+                    <!-- Photo Gallery -->
+                    <div id="photos" class="tab-content active">
+                        <div class="photo-gallery">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/72527edc-0959-4294-8a60-9562d9834202.jpg" alt="Photo 1">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/a8d132e1-66ec-46e9-bce8-37dcb2c87d4a.jpg" alt="Photo 2">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/b602896a-87d8-46bc-884e-264870a49610.jpg" alt="Photo 3">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/bbfdf7c2-37a2-4d66-8430-52f49b02a261.jpg" alt="Photo 4">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/bcd34c77-114c-4d91-b482-f0732d1d815b.jpg" alt="Photo 5">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/f797e116-8b70-4835-9872-fec8a3f2a5b6.jpg" alt="Photo 6">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/9363504b-96f6-4636-b85a-f9299a5ac1f4.jpg" alt="Photo 7">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/ef4e8844-580b-4595-a675-896e83a76733.jpg" alt="Photo 8">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/df611949-6b23-4f29-9555-17fe3afa00d5.jpg" alt="Photo 9">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/b515d14e-bfdb-44cb-aa83-c90b8aa56b46.jpg" alt="Photo 10">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/97107480-84b2-4c9e-883d-62c0fc8b72f2.jpg" alt="Photo 11">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/10172501.jpg" alt="Photo 12">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/ed008b86-2465-42d8-8528-f7d988aa90c8.jpg" alt="Photo 13">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/IMG_20251003_093956.jpg" alt="Photo 14">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/837fe929-4e31-4a65-9067-c13d189864d6.jpg" alt="Photo 15">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/a5671f8f-0449-47b0-87c5-b97b1f1e98bf.jpg" alt="Photo 16">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/e97c00b2-69d5-47b0-9535-f182848361c5.jpg" alt="Photo 17">
+                            <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/b8bdc8d6-c5ae-4fae-a52f-c95733dbf5f7.jpg" alt="Photo 18">
+                        </div>
+                    </div>
+
+                    <!-- Lightbox Modal -->
+                    <div id="lightbox" class="lightbox" aria-hidden="true">
+                        <div class="lightbox-backdrop" data-close>
+                            <div class="lightbox-content" role="dialog" aria-modal="true">
+                                <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+                                <img class="lightbox-img" src="" alt="">
+                                <p class="lightbox-caption"></p>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <!-- Video Gallery -->
+                    <div id="videos" class="tab-content">
+                        <div class="video-gallery">
+                            <div class="video-placeholder" data-video="../../PICTURES/COURSES/INTRO PICS AND VIDS/VID_20251003_083447.mp4">
+                                <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/IMG_20251003_093956.jpg" alt="Video 1" class="thumb">
+                                <div class="play-icon">▶</div>
+                            </div>
+                        
+                            <div class="video-placeholder" data-video="../../PICTURES/COURSES/INTRO PICS AND VIDS/vid1.mp4">
+                                <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/bbfdf7c2-37a2-4d66-8430-52f49b02a261.jpg" alt="Video 2" class="thumb">
+                                <div class="play-icon">▶</div>
+                            </div>
+
+                            <div class="video-placeholder" data-video="../../PICTURES/COURSES/INTRO PICS AND VIDS/e7edb629-52e2-43f1-a6aa-36ae133f2c58.mp4">
+                                <img src="../../PICTURES/COURSES/INTRO PICS AND VIDS/e97c00b2-69d5-47b0-9535-f182848361c5.jpg" alt="Video 3" class="thumb">
+                                <div class="play-icon">▶</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section class="experience-section">
+                <h2>OUR EXPERIENCE</h2>
+                <div class="experience-cards">
+                    <div class="experience-card">
+                        <h3>CLERISH'S EXPERIENCE</h3>
+                        <p>This subject introduced me to how computers really work. We started with flowcharts, then learned about binary numbers and how to compute them. Later on, we moved to programming, where we learned how to apply logic and creativity to solve problems using code.</p>
+                    </div>
+
+                    <div class="experience-card">
+                        <h3>JULIZA'S EXPERIENCE</h3>
+                        <p>This course is one of the subjects I am currently taking since shifting courses. It has been a great starting point for my coding journey and a wonderful learning experience. 
+                            The conversion lessons intrigued me the most — I never thought converting numbers from one base to another could be both fun and challenging at the same time.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

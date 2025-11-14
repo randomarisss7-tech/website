@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PATHFIT - Clierishza</title>
+    <link rel="icon" href="../../PICTURES/Catpics/pfp2.jpg" type="image/x-icon">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../../CSS/shared.css">
+    <link rel="stylesheet" href="../../CSS/COURSES CSS/Pathfit.css">
+
+    <!-- JS Files -->
+    <script src="../../JS/Navbar.js" defer></script>
+    <script src="../../JS/Courses.js" defer></script>
+</head>
+
+<body>
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header Section -->
+        <header class="course-header">
+            <button class="back-btn" onclick="history.back()" aria-label="Go back">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M19 12H5M12 19L5 12L12 5"
+                          stroke="white"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <h1 class="course-header-title">Physical Activity Towards Health and Fitness</h1>
+        </header>
+
+        <div class="container">
+
+            <!-- About Section -->
+            <section class="about-section">
+                <div class="about-text">
+                    <h2>About the Subject</h2>
+                    <p>
+                        PATHfit, which stands for Physical Activity Towards Health and Fitness, is a physical education 
+                        program in Philippine higher education institutions mandated by the Commission on Higher Education (CHED). 
+                        It replaces the old, sport-specific PE courses with a curriculum focused on promoting lifelong 
+                        physical activity and holistic well-being, integrating movement competency training, exercise, and sports.
+                    </p>
+                    <p>
+                        The program includes a mix of indoor and outdoor activities like dance, gym workouts, and various sports, 
+                        designed to improve students' physical and mental health and prepare them for an active lifestyle.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Media Section -->
+            <section class="media-section">
+                <div class="media-tabs">
+                    <button class="tab-btn active" onclick="showTab('photos')">Photos</button>
+                </div>
+
+                <div class="media-content">
+                    
+                    <!-- Photo Gallery -->
+                    <div id="photos" class="tab-content active">
+                        <div class="photo-gallery">
+                            <img src="../../PICTURES/COURSES/PATHFIT/fe7bd543-b433-42c4-a29d-1f9ac477eab7.jpg" alt="PATHFIT activity photo 1">
+                            <img src="../../PICTURES/COURSES/PATHFIT/ee39df08-0e91-422e-b12a-23943b9d9906.jpg" alt="PATHFIT activity photo 2">
+                            <img src="../../PICTURES/COURSES/PATHFIT/e9d14caa-6db8-4051-a21f-3a7800b48bc2.jpg" alt="PATHFIT activity photo 3">
+                            <img src="../../PICTURES/COURSES/PATHFIT/df600c52-8050-433a-b602-48d6c7c70c6e.jpg" alt="PATHFIT activity photo 4">
+                            <img src="../../PICTURES/COURSES/PATHFIT/a293dbde-c2a5-44cb-a420-64901ea433aa.jpg" alt="PATHFIT activity photo 5">
+                            <img src="../../PICTURES/COURSES/PATHFIT/16904547-7ccf-4764-9bec-d120f07bb412.jpg" alt="PATHFIT activity photo 6">
+                            <img src="../../PICTURES/COURSES/PATHFIT/1917a2c9-422a-4c0a-8023-92815b1dc127.jpg" alt="PATHFIT activity photo 7">
+                            <img src="../../PICTURES/COURSES/PATHFIT/922fc6e0-f74d-4ca1-9871-6c806efd9f0a.jpg" alt="PATHFIT activity photo 8">
+                            <img src="../../PICTURES/COURSES/PATHFIT/573b62dc-c869-4544-a508-8ccb432f7dee.jpg" alt="PATHFIT activity photo 9">
+                            <img src="../../PICTURES/COURSES/PATHFIT/2eb30b22-7c23-4b74-ba4f-e7de0014bc88.jpg" alt="PATHFIT activity photo 10">
+                            <img src="../../PICTURES/COURSES/PATHFIT/464d8cc7-7726-4f78-8066-eada75eb825f.jpg" alt="PATHFIT activity photo 11">
+                            <img src="../../PICTURES/COURSES/PATHFIT/369e4611-b3e0-4efe-81cf-62872a537da3.jpg" alt="PATHFIT activity photo 12">
+                            <img src="../../PICTURES/COURSES/PATHFIT/076a963b-8a0a-4078-903d-b6761dee97e3.jpg" alt="PATHFIT activity photo 13">
+                        </div>
+                    </div>
+
+                    <!-- Lightbox Modal -->
+                    <div id="lightbox" class="lightbox" aria-hidden="true">
+                        <div class="lightbox-backdrop" data-close>
+                            <div class="lightbox-content" role="dialog" aria-modal="true">
+                                <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+                                <img class="lightbox-img" src="" alt="">
+                                <p class="lightbox-caption"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section class="experience-section">
+                <h2>Our Experience</h2>
+                <div class="experience-cards">
+                    <div class="experience-card">
+                        <h3>Clerish’s Experience</h3>
+                        <p>
+                            PATHFIT taught us the importance of staying active and healthy. 
+                            We did workouts, learned fitness routines, and understood how exercise 
+                            helps our body and mind, especially during stressful school days. 
+                            It reminded us that taking care of ourselves is also part of being a good student.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purposive Communication - Clierishza</title>
+    <link rel="icon" href="../../PICTURES/Catpics/pfp2.jpg" type="image/x-icon">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../CSS/shared.css">
+    <link rel="stylesheet" href="../../CSS/COURSES CSS/Purpcomm.css">
+
+    <!-- Scripts -->
+    <script src="../../JS/Navbar.js" defer></script>
+    <script src="../../JS/Courses.js" defer></script>
+</head>
+
+<body>
+    <main class="main-content">
+        <!-- Header Section -->
+        <header class="course-header">
+            <button class="back-btn" onclick="history.back()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M19 12H5M12 19L5 12L12 5"
+                          stroke="white"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round" />
+                </svg>
+            </button>
+            <h1 class="course-header-title">Purposive Communication</h1>
+        </header>
+
+        <div class="container">
+
+            <!-- About Section -->
+            <section class="about-section">
+                    <div class="about-text">
+                        <h2>ABOUT THE SUBJECT</h2>
+                        <p>Purposive Communication develops students' ability to communicate effectively in various contexts using different modes and strategies. The course emphasizes critical thinking, cultural sensitivity, and ethical communication practices.</p>
+                        <p>Students learn to create clear, coherent, and compelling messages across different media platforms while considering audience, purpose, and context in their communication endeavors.</p>
+                    </div>
+            </section>
+
+            <!-- Media Section -->
+            <section class="media-section">
+                <div class="media-tabs">
+                    <button class="tab-btn active" onclick="showTab('photos')">PHOTOS</button>
+                </div>
+            
+                <div class="media-content">
+                    <!-- Photo Gallery -->
+                    <div id="photos" class="tab-content active">
+                        <div class="photo-gallery">
+                            <img src="../../PICTURES/COURSES/PURPCOMM/b9089cc3-428d-47e9-8e0f-72284f83ebd3.jpg" alt="Photo 1">
+                            <img src="../../PICTURES/COURSES/PURPCOMM/798e9cec-8cff-4ee0-a4fa-e8f026968e57.jpg" alt="Photo 2">
+                            <img src="../../PICTURES/COURSES/PURPCOMM/0957ef52-0db5-4fee-a37e-3c98655dba51.jpg" alt="Photo 3">
+                            <img src="../../PICTURES/COURSES/PURPCOMM/cb3ee19c-6452-4a6c-ab0b-2c47b81f7db9.jpg" alt="Photo 4">
+                            <img src="../../PICTURES/COURSES/PURPCOMM/1c9c0ba1-42f1-4b97-92ef-f014095319a9.jpg" alt="Photo 5">
+                            <img src="../../PICTURES/COURSES/PURPCOMM/a4e53d21-acca-4e12-84c2-631a177f54ed.jpg" alt="Photo 6">
+                            <img src="../../PICTURES/COURSES/PURPCOMM/dee8ac83-79f6-4766-97bf-803ceeae7f6c.jpg" alt="Photo 7">
+                        </div>
+                    </div>
+
+                    <!-- Lightbox Modal -->
+                    <div id="lightbox" class="lightbox" aria-hidden="true">
+                        <div class="lightbox-backdrop" data-close>
+                            <div class="lightbox-content" role="dialog" aria-modal="true">
+                                <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+                                <img class="lightbox-img" src="" alt="">
+                                <p class="lightbox-caption"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section class="experience-section">
+                <h2>OUR EXPERIENCE</h2>
+                <div class="experience-cards">
+                    <div class="experience-card">
+                        <h3>CLERISH'S EXPERIENCE</h3>
+                        <p>In this subject, we mostly did reports and presentations. 
+                            It helped us improve how we speak, organize ideas, and explain topics clearly in front of others. 
+                            Through this, we learned how to express ourselves with confidence and handle communication in a more professional way. 
+                            It also helped us build teamwork and responsibility.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
